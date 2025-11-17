@@ -1,0 +1,10 @@
+anime_app:
+  package_name: "com.example.animeapp"
+  activities:
+    main: ".MainActivity"
+    search: ".SearchActivity"
+  elements:
+    search_button: "Search"
+    search_input: "com.example.animeapp:id/search_input"
+    episode_list: "com.example.animeapp:id/episode_list"
+    download_button: "Download"

@@ -1,0 +1,17 @@
+device:
+  connection_timeout: 30
+  action_delay: 1
+  screenshot_quality: 80
+
+automation:
+  max_retries: 3
+  retry_delay: 5
+  parallel_tasks: 1
+
+downloads:
+  path: "./downloads"
+  organize_by_anime: true
+  
+logging:
+  level: "INFO"
+  file: "./logs/automation.log"
